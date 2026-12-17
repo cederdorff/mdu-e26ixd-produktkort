@@ -1,10 +1,11 @@
 import { products } from "./products.js"; // Import the products array from products.js
 
-const productGrid = document.querySelector("#product-grid"); // Select the product grid element from the DOM
-
-// Takes one product and returns the HTML for one product card.
+// Function to render a single product card in the product grid
 function renderProduct(product) {
-  return /*html*/ `
+  const productGrid = document.querySelector("#product-grid"); // Select the product grid element from the DOM
+
+  // Append the product card HTML to the product grid using template literals
+  productGrid.innerHTML += /*html*/ `
     <article class="product-card">
       <img class="product-card__image" src="${product.image}" alt="${product.name}" />
       <p class="product-card__category">${product.category}</p>
@@ -14,12 +15,12 @@ function renderProduct(product) {
   `;
 }
 
-// Takes a list of products and renders them all.
-function renderProducts(productList) {
-  for (const product of productList) {
-    productGrid.innerHTML += renderProduct(product);
+// Function to render all products in the products array
+function renderProducts() {
+  for (const product of products) {
+    renderProduct(product);
   }
 }
 
-// Call the renderProducts function with the imported products array to display them on the page
-renderProducts(products);
+// Call the renderProducts function to display all products on the page
+renderProducts();
