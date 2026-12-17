@@ -1,3 +1,1 @@
-import { products } from "./products.js";
-
-console.log(products);
+// Your JavaScript goes here. Follow the steps in README.md.
