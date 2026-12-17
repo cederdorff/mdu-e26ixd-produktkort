@@ -2,7 +2,7 @@
 
 RACE's eksempel til RACE 1: Produktkort i HTML, CSS & JS (2. semester IxD, forår 2027).
 
-RACE.js er en fiktiv tøjbutik: *Style without exceptions.* Et produkt-grid i vanilla JavaScript: data i et array af objekter, `formatPrice()` og `renderProduct()`, og ét kort pr. produkt med `for...of` og `innerHTML`.
+RACE.js er en fiktiv tøjbutik: *Style without exceptions.* Et produkt-grid i vanilla JavaScript: data i et array af objekter, `renderProduct()` og `renderProducts()`, og ét kort pr. produkt med `for...of` og `innerHTML`.
 
 | Fil | Indhold |
 | --- | --- |
@@ -10,7 +10,7 @@ RACE.js er en fiktiv tøjbutik: *Style without exceptions.* Et produkt-grid i va
 | `styles.css` | Design tokens som CSS-variabler, styling af header, produktkort og footer, og responsive regler nederst |
 | `products.js` | Produkterne som et array af objekter (`export`) |
 | `favicon.svg` | Semikolon-ikonet i browserfanen |
-| `app.js` | Importerer produkterne og viser dem med `formatPrice()` og `renderProduct()` |
+| `app.js` | Importerer produkterne og viser dem med `renderProduct()` og `renderProducts()` |
 
 ## Branch: `race-03-favorite-vanilla`
 

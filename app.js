@@ -2,11 +2,6 @@ import { products } from "./products.js"; // Import the products array from prod
 
 const productGrid = document.querySelector("#product-grid"); // Select the product grid element from the DOM
 
-// price is a parameter. When we call formatPrice(249), 249 is the argument.
-function formatPrice(price) {
-  return `${price} DKK`;
-}
-
 // Takes one product and returns the HTML for one product card.
 function renderProduct(product) {
   return /*html*/ `
@@ -24,7 +19,7 @@ function renderProduct(product) {
       </div>
       <p class="product-card__category">${product.category}</p>
       <h2 class="product-card__name">${product.name}</h2>
-      <p class="product-card__price">${formatPrice(product.price)}</p>
+      <p class="product-card__price">${product.price} DKK</p>
     </article>
   `;
 }
