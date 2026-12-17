@@ -12,6 +12,10 @@ RACE.js er en fiktiv tøjbutik: *Style without exceptions.* Et produkt-grid i va
 | `favicon.svg` | Semikolon-ikonet i browserfanen |
 | `app.js` | Importerer produkterne og viser dem med `formatPrice()` og `renderProduct()` |
 
+## Branch: `race-03-favorite-vanilla`
+
+Til før/nu i RACE 3: et favorit-hjerte på hvert kort i vanilla JavaScript. Her skal du selv finde knapperne, lytte efter klik og opdatere DOM'en (`aria-pressed` og hjertets `fill`). I React (`race-03-state` i `mdu-e26ixd-webshop`) ændrer du bare state, og så følger UI'en med.
+
 ## Kør projektet
 
 Åbn `index.html` med **Live Server** i VS Code. `app.js` er et modul (`type="module"`), så siden virker ikke, hvis du bare dobbeltklikker på filen.
