@@ -12,6 +12,7 @@
   --space-l: 24px;
   --radius: 16px;
   --radius-s: 8px;
+  --page-width: 1200px;
 }
 
 body {
@@ -26,12 +27,20 @@ a {
   text-decoration: none;
 }
 
+/* Page width: content stops at --page-width and is centered,
+   while the header and footer backgrounds still fill the screen */
+.site-header,
+main,
+.site-footer {
+  padding-inline: max(var(--space-l), (100% - var(--page-width)) / 2);
+}
+
 /* Header */
 .site-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: var(--space-m) var(--space-l);
+  padding-block: var(--space-m);
   background: var(--color-blue);
   color: var(--color-surface);
 }
@@ -52,7 +61,7 @@ a {
 
 /* Page content */
 main {
-  padding: var(--space-l);
+  padding-block: var(--space-l);
 }
 
 .page-intro h1 {
@@ -109,7 +118,7 @@ main {
 
 /* Footer */
 .site-footer {
-  padding: var(--space-l);
+  padding-block: var(--space-l);
   background: var(--color-lavender);
 }
 
